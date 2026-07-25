@@ -28,6 +28,10 @@ PRODUCT_SHIPPING_API_LEVEL := 33
 # VNDK API
 PRODUCT_TARGET_VNDK_VERSION := 33
 
+# Android 17/ap4a enables CrashRecovery; keep Soong's classpath check satisfied.
+PRODUCT_APEX_SYSTEM_SERVER_JARS += \
+    com.android.crashrecovery:service-crashrecovery
+
 # Dynamic partitions
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
 

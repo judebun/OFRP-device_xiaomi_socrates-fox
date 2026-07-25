@@ -2,7 +2,7 @@
 set -e
 
 variant=$(getprop ro.boot.hardware.sku)
-base_name="Xiaomi 13 Pro"
+base_name="Redmi K60 Pro"
 log_file="/tmp/recovery.log"
 
 log() {

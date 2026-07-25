@@ -152,7 +152,8 @@ TW_USE_TOOLBOX := true
 TARGET_USES_MKE2FS := true
 TW_INCLUDE_FUSE_EXFAT := true
 TW_INCLUDE_FUSE_NTFS := true
-TW_INPUT_BLACKLIST := "hbtp_vm"
+TW_INPUT_BLACKLIST := "hbtp_vm uinput-goodix"
+TW_WHITELIST_INPUT := "goodix_ts"
 TW_BRIGHTNESS_PATH := "/sys/class/backlight/panel0-backlight/brightness"
 TW_MAX_BRIGHTNESS := 2047
 TW_EXTRA_LANGUAGES := true
@@ -166,7 +167,7 @@ TW_HAS_EDL_MODE := false
 TW_USE_SERIALNO_PROPERTY_FOR_DEVICE_ID := true
 TW_SCREEN_BLANK_ON_BOOT := true
 
-TW_LOAD_VENDOR_MODULES := "adsp_loader_dlkm.ko goodix_core.ko qti_battery_charger.ko rproc_qcom_common.ko q6_dlkm.ko qcom_q6v5.ko qcom_q6v5_pas.ko qcom_sysmon.ko nxp-nci.ko qcom-hv-haptics.ko"
+TW_LOAD_VENDOR_MODULES := "adsp_loader_dlkm.ko goodix_core.ko xiaomi_touch.ko goodix_fod.ko qti_battery_charger.ko rproc_qcom_common.ko q6_dlkm.ko qcom_q6v5.ko qcom_q6v5_pas.ko qcom_sysmon.ko nxp-nci.ko qcom-hv-haptics.ko"
 
 
 TW_LOAD_VENDOR_MODULES_EXCLUDE_GKI := true
@@ -174,4 +175,5 @@ TW_LOAD_PREBUILT_MODULES_AT_FIRST := true
 TW_CUSTOM_CPU_TEMP_PATH := "/sys/class/thermal/thermal_zone35/temp" # CPU-0-0-0
 TW_BACKUP_EXCLUSIONS := /data/fonts
 TW_DEVICE_VERSION := Redmi_K60_Pro
+FOX_ENABLE_SUKISU_SUPPORT := 0
 #TW_NO_NETWORK := true
